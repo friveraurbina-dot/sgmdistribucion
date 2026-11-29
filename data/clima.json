@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-11-29T11:37:34",
+  "actualizado": "2026-11-29T22:02:22",
   "fecha": "29 de November, 2026",
   "ciudades": [
     {
       "ciudad": "Los Andes",
-      "max": 30,
+      "max": 29,
       "min": 14,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "Casablanca",
-      "max": 27,
+      "max": 26,
       "min": 16,
       "condicion": "Parcialmente nublado"
     },
@@ -36,19 +36,19 @@
     },
     {
       "hora": "12:00",
-      "temp": 30
-    },
-    {
-      "hora": "14:00",
       "temp": 29
     },
     {
-      "hora": "16:00",
+      "hora": "14:00",
       "temp": 28
     },
     {
+      "hora": "16:00",
+      "temp": 27
+    },
+    {
       "hora": "18:00",
-      "temp": 26
+      "temp": 25
     },
     {
       "hora": "20:00",
