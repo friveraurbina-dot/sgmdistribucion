@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T04:01:24",
+  "actualizado": "2026-12-08T21:11:09",
   "fecha": "8 de December, 2026",
   "ciudades": [
     {
@@ -11,13 +11,13 @@
     {
       "ciudad": "Casablanca",
       "max": 24,
-      "min": 13,
+      "min": 14,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "La Ligua",
-      "max": 24,
-      "min": 13,
+      "max": 25,
+      "min": 14,
       "condicion": "Parcialmente nublado"
     }
   ],
