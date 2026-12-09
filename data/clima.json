@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T21:11:09",
-  "fecha": "8 de December, 2026",
+  "actualizado": "2026-12-09T16:01:22",
+  "fecha": "9 de December, 2026",
   "ciudades": [
     {
       "ciudad": "Los Andes",
@@ -10,14 +10,14 @@
     },
     {
       "ciudad": "Casablanca",
-      "max": 24,
-      "min": 14,
+      "max": 25,
+      "min": 13,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "La Ligua",
-      "max": 25,
-      "min": 14,
+      "max": 26,
+      "min": 15,
       "condicion": "Parcialmente nublado"
     }
   ],
