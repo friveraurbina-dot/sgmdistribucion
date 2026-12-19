@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T08:56:24",
+  "actualizado": "2026-12-19T14:54:44",
   "fecha": "19 de December, 2026",
   "ciudades": [
     {
@@ -16,8 +16,8 @@
     },
     {
       "ciudad": "La Ligua",
-      "max": 27,
-      "min": 15,
+      "max": 26,
+      "min": 14,
       "condicion": "Parcialmente nublado"
     }
   ],
