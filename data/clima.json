@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T09:39:01",
+  "actualizado": "2026-12-23T20:28:19",
   "fecha": "23 de December, 2026",
   "ciudades": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "ciudad": "Casablanca",
-      "max": 23,
+      "max": 24,
       "min": 11,
       "condicion": "Parcialmente nublado"
     },
