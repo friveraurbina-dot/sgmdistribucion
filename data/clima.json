@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-26T19:17:44",
-  "fecha": "26 de December, 2026",
+  "actualizado": "2026-12-27T00:23:59",
+  "fecha": "27 de December, 2026",
   "ciudades": [
     {
       "ciudad": "Los Andes",
-      "max": 31,
+      "max": 30,
       "min": 9,
       "condicion": "Parcialmente nublado"
     },
@@ -36,19 +36,19 @@
     },
     {
       "hora": "12:00",
-      "temp": 31
-    },
-    {
-      "hora": "14:00",
       "temp": 30
     },
     {
-      "hora": "16:00",
+      "hora": "14:00",
       "temp": 29
     },
     {
+      "hora": "16:00",
+      "temp": 28
+    },
+    {
       "hora": "18:00",
-      "temp": 27
+      "temp": 26
     },
     {
       "hora": "20:00",
