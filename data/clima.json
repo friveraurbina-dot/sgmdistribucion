@@ -1,58 +1,58 @@
 {
-  "actualizado": "2026-12-29T00:05:13",
+  "actualizado": "2026-12-29T10:31:35",
   "fecha": "29 de December, 2026",
   "ciudades": [
     {
       "ciudad": "Los Andes",
-      "max": 31,
-      "min": 15,
+      "max": 30,
+      "min": 16,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "Casablanca",
       "max": 27,
-      "min": 12,
+      "min": 15,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "La Ligua",
-      "max": 26,
-      "min": 14,
+      "max": 27,
+      "min": 16,
       "condicion": "Parcialmente nublado"
     }
   ],
   "horas": [
     {
       "hora": "06:00",
-      "temp": 15
+      "temp": 16
     },
     {
       "hora": "08:00",
-      "temp": 17
+      "temp": 18
     },
     {
       "hora": "10:00",
-      "temp": 19
+      "temp": 20
     },
     {
       "hora": "12:00",
-      "temp": 31
-    },
-    {
-      "hora": "14:00",
       "temp": 30
     },
     {
-      "hora": "16:00",
+      "hora": "14:00",
       "temp": 29
     },
     {
+      "hora": "16:00",
+      "temp": 28
+    },
+    {
       "hora": "18:00",
-      "temp": 27
+      "temp": 26
     },
     {
       "hora": "20:00",
-      "temp": 17
+      "temp": 18
     }
   ]
 }
