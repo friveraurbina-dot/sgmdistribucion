@@ -1,23 +1,17 @@
 {
-  "actualizado": "2026-12-30T23:48:22",
-  "fecha": "30 de December, 2026",
+  "actualizado": "2026-12-31T10:18:51",
+  "fecha": "31 de December, 2026",
   "ciudades": [
     {
-      "ciudad": "Viña del Mar",
-      "max": 20,
-      "min": 16,
-      "condicion": "Parcialmente nublado"
-    },
-    {
       "ciudad": "Los Andes",
-      "max": 33,
-      "min": 15,
+      "max": 36,
+      "min": 19,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "Casablanca",
-      "max": 29,
-      "min": 14,
+      "max": 31,
+      "min": 16,
       "condicion": "Parcialmente nublado"
     },
     {
@@ -30,35 +24,35 @@
   "horas": [
     {
       "hora": "06:00",
-      "temp": 16
-    },
-    {
-      "hora": "08:00",
-      "temp": 18
-    },
-    {
-      "hora": "10:00",
-      "temp": 20
-    },
-    {
-      "hora": "12:00",
-      "temp": 20
-    },
-    {
-      "hora": "14:00",
       "temp": 19
     },
     {
+      "hora": "08:00",
+      "temp": 21
+    },
+    {
+      "hora": "10:00",
+      "temp": 23
+    },
+    {
+      "hora": "12:00",
+      "temp": 36
+    },
+    {
+      "hora": "14:00",
+      "temp": 35
+    },
+    {
       "hora": "16:00",
-      "temp": 18
+      "temp": 34
     },
     {
       "hora": "18:00",
-      "temp": 16
+      "temp": 32
     },
     {
       "hora": "20:00",
-      "temp": 18
+      "temp": 21
     }
   ]
 }
