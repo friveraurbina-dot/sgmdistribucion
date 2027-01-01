@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-31T21:13:37",
-  "fecha": "31 de December, 2026",
+  "actualizado": "2027-01-01T10:46:07",
+  "fecha": "1 de January, 2027",
   "ciudades": [
     {
       "ciudad": "Los Andes",
-      "max": 35,
+      "max": 33,
       "min": 18,
       "condicion": "Parcialmente nublado"
     },
@@ -16,8 +16,8 @@
     },
     {
       "ciudad": "La Ligua",
-      "max": 28,
-      "min": 14,
+      "max": 27,
+      "min": 15,
       "condicion": "Parcialmente nublado"
     }
   ],
@@ -36,19 +36,19 @@
     },
     {
       "hora": "12:00",
-      "temp": 35
-    },
-    {
-      "hora": "14:00",
-      "temp": 34
-    },
-    {
-      "hora": "16:00",
       "temp": 33
     },
     {
-      "hora": "18:00",
+      "hora": "14:00",
+      "temp": 32
+    },
+    {
+      "hora": "16:00",
       "temp": 31
+    },
+    {
+      "hora": "18:00",
+      "temp": 29
     },
     {
       "hora": "20:00",
