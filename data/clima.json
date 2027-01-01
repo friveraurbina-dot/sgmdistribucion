@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T10:46:07",
+  "actualizado": "2027-01-01T21:36:44",
   "fecha": "1 de January, 2027",
   "ciudades": [
     {
@@ -10,14 +10,14 @@
     },
     {
       "ciudad": "Casablanca",
-      "max": 29,
-      "min": 15,
+      "max": 28,
+      "min": 14,
       "condicion": "Parcialmente nublado"
     },
     {
       "ciudad": "La Ligua",
-      "max": 27,
-      "min": 15,
+      "max": 26,
+      "min": 16,
       "condicion": "Parcialmente nublado"
     }
   ],
